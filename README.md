@@ -9,3 +9,6 @@
 - Spring Boot (security, web, hibernate + jpa)
 - Postgresql, Clickhouse
 - Docker
+
+### Other skills
+- Scrap developing
